@@ -135,13 +135,13 @@ The analysis helps explore questions such as:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Himanshuwadhai/-netflix-business-insights.git
+git clone https://github.com/Himanshuwadhai/-netflix-business-insights..git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd -netflix-business-insights
+cd "-netflix-business-insights."
 ```
 
 ### 3. Install dependencies
@@ -202,7 +202,7 @@ Through this project, I developed practical experience in:
 
 GitHub: [@Himanshuwadhai](https://github.com/Himanshuwadhai)
 
-Project Repository: [Netflix Business Insights](https://github.com/Himanshuwadhai/-netflix-business-insights)
+Project Repository: [Netflix Business Insights](https://github.com/Himanshuwadhai/-netflix-business-insights.)
 
 ---
 
