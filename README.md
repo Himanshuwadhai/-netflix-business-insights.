@@ -166,7 +166,13 @@ http://localhost:8501
 
 ## 🌐 Live Dashboard
 
-**Streamlit App:** Add your deployed Streamlit URL here.
+🚀 **Explore the Netflix Business Insights Dashboard here:**
+
+[**Open Netflix Business Insights Dashboard**](https://sp4e9qhcpcwnwv55k6f6hr.streamlit.app/)
+
+Experience interactive visualizations, explore Netflix content trends, and discover data-driven business insights.
+
+
 
 ## 📁 Dataset Path
 
